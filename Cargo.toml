@@ -1,0 +1,7 @@
+[package]
+name = "kalkulator-tanggal"
+version = "0.1.0"
+edition = "2021"
+description = "CLI Rust kalkulator tanggal berbahasa Indonesia: selisih hari, umur, tambah/kurang hari, dan nama hari."
+
+[dependencies]
