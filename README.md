@@ -52,3 +52,7 @@ cargo test
 ## Lisensi
 
 MIT
+
+## Versi Android
+
+Kalkulator Tanggal juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/kalkulator-tanggal/releases/latest), lalu pasang berkas `kalkulator-tanggal-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
